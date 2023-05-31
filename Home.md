@@ -4,7 +4,7 @@ En este repositorio, encontrarás una colección de problemas de JavaScript orga
 
 ## Navegación
 
-- [Nivel Básico](Index para visualizar/Nivel Basico): En este nivel, encontrarás problemas introductorios diseñados para familiarizarte con los conceptos básicos de JavaScript.
+- [Nivel Básico](https://github.com/Shuyin-debug/JS/tree/main/Index%20para%20visualizar/Nivel%20Basico): En este nivel, encontrarás problemas introductorios diseñados para familiarizarte con los conceptos básicos de JavaScript.
 
 - [Nivel Intermedio](ruta_del_index_intermedio): Aquí se presentan desafíos que te permitirán profundizar tus conocimientos y enfrentarte a problemas más complejos.
 
