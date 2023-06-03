@@ -7,5 +7,6 @@ Aquí se enumeran algunas de las cosas que faltan por agregar en el proyecto:
 - [ ] Agregar un Index principal que pueda redirigir a los distintos niveles de problema.
 - [ ] Proporcionar un resultado avanzado para cada problema (solo si es posible) y explicar como funciona.
 - [ ] Documentar cómo contribuir al proyecto en la página de contribución.
+- [ ] Explicar sentencia label en nivel junior
 
 Si tienes más ideas o sugerencias sobre qué agregar, no dudes en compartirlas.
