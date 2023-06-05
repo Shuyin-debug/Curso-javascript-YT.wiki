@@ -9,5 +9,6 @@ Aquí se enumeran algunas de las cosas que faltan por agregar en el proyecto:
 - [ ] Documentar cómo contribuir al proyecto en la página de contribución.
 - [ ] Explicar sentencia label en nivel junior
 - [ ] Explicar las funciones en nivel junior
+- [ ] En el problema B del nivel junior agregar pedir el parametro tiempo al usuario.
 
 Si tienes más ideas o sugerencias sobre qué agregar, no dudes en compartirlas.
