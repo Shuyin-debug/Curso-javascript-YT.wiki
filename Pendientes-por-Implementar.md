@@ -8,5 +8,6 @@ Aquí se enumeran algunas de las cosas que faltan por agregar en el proyecto:
 - [ ] Proporcionar un resultado avanzado para cada problema (solo si es posible) y explicar como funciona.
 - [ ] Documentar cómo contribuir al proyecto en la página de contribución.
 - [ ] Explicar sentencia label en nivel junior
+- [ ] Explicar las funciones en nivel junior
 
 Si tienes más ideas o sugerencias sobre qué agregar, no dudes en compartirlas.
