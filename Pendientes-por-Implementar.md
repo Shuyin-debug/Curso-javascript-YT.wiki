@@ -10,5 +10,6 @@ Aquí se enumeran algunas de las cosas que faltan por agregar en el proyecto:
 - [ ] Explicar sentencia label en nivel junior
 - [ ] Explicar las funciones en nivel junior
 - [ ] En el problema B del nivel junior agregar pedir el parametro tiempo al usuario.
+- [ ] Explicar que es una matriz bidimensional ( array dentro de otro array ) en nivel junior
 
 Si tienes más ideas o sugerencias sobre qué agregar, no dudes en compartirlas.
