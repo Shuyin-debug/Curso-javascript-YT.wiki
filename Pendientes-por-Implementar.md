@@ -12,6 +12,6 @@ Aquí se enumeran algunas de las cosas que faltan por agregar en el proyecto:
 - [ ] En el problema B del nivel junior agregar pedir el parametro tiempo al usuario.
 - [ ] Explicar que es una matriz bidimensional ( array dentro de otro array ) en nivel junior
 - [ ] Mostrar los distintos operadores lógicos
-- [ ] Programacion orientada a objetos
+- [ ] Agregar los métodos de cadenas que faltan
 
 Si tienes más ideas o sugerencias sobre qué agregar, no dudes en compartirlas.
